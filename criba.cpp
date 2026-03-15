@@ -27,7 +27,37 @@ void criba(){
         }
     }
 }
+// criba actualizada
+/*
+const int N = 1e7 + 5; 
+int p[N];
 
+void criba(){   
+    p[0] = 1; p[1] = 1;
+    for(int i = 2; i< N; i++){
+        if(p[i] == 0){
+            for(int j = i; j < N; j+=i) p[j] = i;
+        }
+    }
+}*/
+// phi de 1 a N
+/*
+int phi[N];
+void phi_1_to_n(int n) {
+    phi[0] = 0;
+    phi[1] = 1;
+    for (int i = 2; i <= n; i++)
+        phi[i] = i;
+ 
+    for (int i = 2; i <= n; i++) {
+        if (phi[i] == i) {
+            for (int j = i; j <= n; j += i)
+                phi[j] -= phi[j] / i;
+        }
+    }
+}
+*/
 int main(){
     criba();
+    //cout << p[2] << "  " << p[3] << endl;
 }
